@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:var(--tg-theme-bg-color,#09090b);--panel:var(--tg-theme-secondary-bg-color,#141418);--line:var(--tg-theme-hint-color,#303036);--muted:var(--tg-theme-hint-color,#9999a3);--white:var(--tg-theme-text-color,#f4f4f5);--accent:var(--tg-theme-button-color,#a7a7ae);--viewport-height:100dvh}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit}
+.app-shell{max-width:560px;min-height:100vh;min-height:var(--viewport-height);margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 18px calc(88px + env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 0%,#202027 0%,var(--bg) 75%)}
+.topbar{height:74px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.brand-mark{width:42px;height:42px;border:1px solid #777780;border-radius:12px;display:grid;place-items:center;font-size:25px;font-weight:900;font-style:italic;background:linear-gradient(145deg,#34343b,#101014);box-shadow:0 0 22px #ffffff12}
+.brand-name{font-weight:900;letter-spacing:3px;font-size:17px}
+.brand-sub{font-size:9px;letter-spacing:1.7px;color:var(--muted);margin-top:3px}
+.status{margin-left:auto;font-size:9px;letter-spacing:1.4px;color:#c7c7ce}
+.status i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#a7a7ae;margin-right:6px;box-shadow:0 0 8px #fff8}
+.hero{padding:42px 4px 34px}
+.eyebrow{font-size:10px;letter-spacing:4px;color:var(--muted)}
+h1{font-size:clamp(58px,17vw,92px);line-height:.95;letter-spacing:-5px;margin:12px 0 15px;font-weight:950;font-style:italic;text-shadow:0 4px 28px #ffffff20}
+h1 span{color:#8f8f99}
+.hero p{font-size:14px;color:#b8b8c0;margin:0}
+.hero-line{height:1px;background:linear-gradient(90deg,#aaa,transparent);margin:28px 0 12px}
+.hero-note{font-size:9px;letter-spacing:2.5px;color:#777780}
+.section{margin:16px 0 28px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:2px;color:#d4d4da;margin-bottom:13px}
+.section-heading b{font-size:9px;color:#73737d;font-weight:500}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;text-align:left;min-height:145px;padding:17px 14px;background:linear-gradient(145deg,#202026,#111115);border:1px solid #38383f;border-radius:15px;color:var(--white);cursor:pointer}
+.tile:active{transform:scale(.985)}
+.tile-icon{display:block;font-size:23px;color:#d7d7de;margin-bottom:17px}
+.tile strong{display:block;font-size:15px}
+.tile small{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.tile-arrow{position:absolute;right:13px;top:13px;color:#85858e}
+.content-panel{scroll-margin-top:15px}
+.article{padding:17px 16px;margin:10px 0;background:#121216;border:1px solid #2d2d34;border-radius:14px}
+.article-meta{font-size:9px;letter-spacing:1.5px;color:#8f8f99}
+.article h2{font-size:17px;margin:11px 0 7px}
+.article p{font-size:13px;line-height:1.6;color:#b7b7c0;margin:0}
+.bottom-nav{position:fixed;z-index:5;bottom:0;left:50%;transform:translateX(-50%);width:min(560px,100%);display:flex;justify-content:space-around;padding:11px 10px calc(11px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--panel) 92%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(16px)}
+.nav-btn{border:0;background:none;color:#85858e;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:76px}
+.nav-btn span{font-size:19px}
+.nav-btn.active{color:var(--white)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:360px){.app-shell{padding-left:13px;padding-right:13px}.tiles{gap:8px}.tile{padding:14px 11px;min-height:135px}.nav-btn{min-width:68px}}
+footer{text-align:center;color:#696972;font-size:9px;letter-spacing:3px;padding:10px 0 20px}
+footer span{color:#aaa}
+@media(min-width:600px){.app-shell{border-left:1px solid #222;border-right:1px solid #222}.bottom-nav{border-left:1px solid #333;border-right:1px solid #333}}
